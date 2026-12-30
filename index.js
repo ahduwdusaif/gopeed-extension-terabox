@@ -95,7 +95,7 @@ async function getFolder(shorturl, jsToken, referer, dir, depth, output) {
       const reason = data && (data.errmsg || data.show_msg || data.errno);
       throw new Error("TeraBox 文件列表解析失败：" + (reason || "未知错误") + "。分享可能失效、需要提取码或触发验证。");
     }
-    const entries = data.list || [];
+   gopeed.logger.info("[TeraBox] First file: " + JSON.stringify(entries[0]));
     for (let i = 0; i < entries.length; i++) {
       const item = entries[i];
       const isDir = String(item.isdir) === "1";
