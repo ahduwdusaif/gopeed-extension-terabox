@@ -1,0 +1,29 @@
+{
+  "name": "terabox-share-resolver",
+  "author": "chatgpt-community",
+  "title": "TeraBox Share Resolver",
+  "description": "Resolve public TeraBox share links and add shared files to Gopeed.",
+  "version": "0.1.0",
+  "homepage": "https://gopeed.com/",
+  "repository": {
+    "url": "https://github.com/REPLACE_WITH_YOUR_ACCOUNT/gopeed-extension-terabox"
+  },
+  "scripts": [
+    {
+      "event": "onResolve",
+      "match": {
+        "urls": [
+          "*://terabox.com/s/*",
+          "*://www.terabox.com/s/*",
+          "*://1024terabox.com/s/*",
+          "*://www.1024terabox.com/s/*",
+          "*://terabox.app/s/*",
+          "*://www.terabox.app/s/*",
+          "*://1024tera.com/s/*",
+          "*://www.1024tera.com/s/*"
+        ]
+      },
+      "entry": "index.js"
+    }
+  ]
+}
